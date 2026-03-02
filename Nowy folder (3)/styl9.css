@@ -1,0 +1,7 @@
+.a {height: 720px;width: 820px;text-align: center;border-radius: 15px;border-style: ridge;border-color:  rgb(134, 4, 4);float: left;background-color:rgba(59, 1, 1, 0.6);}
+img {border-style: dotted;border-radius: 20px;border-color: brown;margin-top: 20px;}
+.b {height: 720px;width: 820px;text-align: center;border-radius: 15px;border-style: ridge;border-color: rgb(133, 3, 3);float: right;background-color:rgba(59, 1, 1, 0.6);}
+body {background-image: url('outerspace-55.gif');background-size: cover; }
+h3 {color: gray;}
+h1 {color: rgb(225, 238, 250); text-align: center;background-color: rgba(182, 49, 49, 0.4);}
+h4 {color: rgb(194, 194, 194);}
